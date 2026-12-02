@@ -16,7 +16,8 @@
         "crate"
       ],
       "matchSourceUrls": [
-        "https://github.com/tauri-apps/plugins-workspace"
+        "https://github.com/tauri-apps/plugins-workspace",
+        "https://github.com/tauri-apps/tauri"
       ],
       "groupName": "Update tauri packages"
     }
